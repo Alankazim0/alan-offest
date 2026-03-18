@@ -1,38 +1,22 @@
-{
-  "Bypass_v4.3": {
-    "1_AntiBan": "0x12A11B40",
-    "2_ReportPatch": "0x12C33D20",
-    "3_SecurityCallback": "0x12B55E10",
-    "4_GuestReset": "0x12E99A30"
-  },
-  "Combat_Brutal": {
-    "5_SilentAim": "0x12B88C10",
-    "6_MagicBullet": "0x12B99D20",
-    "7_AutoHeadshot": "0x12B88C20",
-    "8_NoRecoil": "0x12D44B10",
-    "9_ZeroSpread": "0x12D55C20",
-    "10_InstantHit": "0x12E22D10",
-    "11_WallShot": "0x12F33C40",
-    "12_BulletTrack": "0x12F44D50"
-  },
-  "Visual_v4.3": {
-    "13_GWorld": "0x13224450",
-    "14_GNames": "0x13224460",
-    "15_ViewMatrix": "0x13224470",
-    "16_IpadView": "0x12C55B20",
-    "17_GodView": "0x12F99E10",
-    "18_Skeleton": "0x12A22C30",
-    "19_BoxESP": "0x12A44D50",
-    "20_LineESP": "0x12A33C40"
-  },
-  "World_Vehicle": {
-    "21_NoFog": "0x12F55A20",
-    "22_BlackSky": "0x12D66E10",
-    "23_NightMode": "0x12F66B30",
-    "24_FastPara": "0x12E44D50",
-    "25_SpeedCar": "0x12D77F20",
-    "26_JumpCar": "0x12B44C10",
-    "27_FlyCar": "0x12D88C30",
-    "28_CarUnderwater": "0x12D99B20"
-  }
-}
+#ifndef OFFSETS_H
+#define OFFSETS_H
+
+// --- [ Index Definition for GitHub Data ] ---
+// ئەمانە ئەو ئیندێکسانەن کە لە ناو FinalOffsets[i] بەکاریان دێنین
+
+#define idxGWorld        0x993F6A8
+#define idxViewMatrix    0x993F720
+#define idxGetBone       0x64B0D30
+#define idxPlayerName    0x929AE00
+#define idxDistance      0x970E638
+#define idxHealth        0x8B98168
+#define idxTeamID        0x8B6B900
+#define idxVisCheck      0x9764408
+#define idxAimbot        0x89C7548
+#define idxSilentAim     0x9764330
+#define idxNoRecoil      0x8A6BD80
+#define idxFlyMode       0x883A190
+#define idxiPadView      0x735D20E
+#define idxInstantHit    0x71B91BE
+#define idxAntiReport    0x709CAEB
+#define idxGuestReset    0x6FD39C9
